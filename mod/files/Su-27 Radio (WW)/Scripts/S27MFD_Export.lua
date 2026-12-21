@@ -278,7 +278,7 @@ local function log_err(msg)
 	if log and log.write then log.write("S27MFD", log.ERROR, tostring(msg)) end
 end
 
--- transport: UDP to the cockpit device on this PC (127.0.0.1). The KRN
+-- transport: UDP to the cockpit device on this PC (127.0.0.1). The cockpit
 -- plugin devices share numbers with the jet's own devices, so GetDevice(n)
 -- from here would reach the wrong system - a local socket avoids that.
 -- LuaSocket is shared with the other export tools: one already loaded is
